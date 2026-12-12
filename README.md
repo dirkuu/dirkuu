@@ -3,6 +3,8 @@
 ### <p align=center> Go ahead and sign: </p>
 #### <p align=center> [Strawpage](https://detectivepony.straw.page) | [Atabook](https://dirkuu.atabook.org)
 
+## <p align=center> [COLOR MY TREE!](https://colormytree.me/2026/01JEZ6J601CP3QYTY82KAJS3Z2?page=1)
+
 ### *<p align=center>*  [DISCORD SERVER](https://discord.gg/nwjBMHHZmS)
 *<p align=center>* JOIN **DIRKCORD** TODAY! (16+)
 
